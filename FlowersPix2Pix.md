@@ -1,6 +1,6 @@
-Welcome to the flowersPix2Pix wiki!
+# Welcome to the flowersPix2Pix wiki!
 
-we generate realistic flowers with tensorflow:
+## we generate realistic flowers with tensorflow:
 
 ![result](https://github.com/Neira1991/flowersPix2Pix/blob/master/result/t%C3%A9l%C3%A9chargement2.png)
 ![result](https://github.com/Neira1991/flowersPix2Pix/blob/master/result/t%C3%A9l%C3%A9chargement3.png)
